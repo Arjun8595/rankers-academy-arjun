@@ -1,0 +1,3015 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rankers Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+  <!--==== nav bar===== -->
+  <nav class="navbar">
+
+    <!-- LOGO -->
+    <div class="logo">
+      <img src="images/rankerslogo.jpeg" alt="Rankers Academy Logo">
+      <span>Rankers Academy</span>
+    </div>
+
+    <!-- DESKTOP SEARCH -->
+    <input type="text" id="searchInput" placeholder="Search class, subject, chapter..." onkeyup="searchContent()" />
+
+    <!-- MOBILE ICONS -->
+    <div class="nav-icons">
+      <span id="searchIcon">🔍</span>
+      <span id="menuIcon">&#9776;</span>
+    </div>
+
+    <!-- NAV LINKS -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About us</a></li>
+      <li><a href="#courses">Courses</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#ncert">Ncert Solution</a></li>
+      <li><a href="#ra-ncert-root">Notes</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+
+  </nav>
+
+  <!--===== HERO SECTION ===== -->
+  <!-- whatsapp message   -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Welcome to Rankers Academy</h1>
+      <p>Your journey to excellence starts here.</p>
+
+      <a href="#" class="cta-button" onclick="openJoinModal()">Join Rankers</a>
+    </div>
+
+    <svg class="hero-curve" viewBox="0 0 1440 160" preserveAspectRatio="none">
+      <path d="M0,80 C360,160 720,0 1440,100 L1440,160 L0,160 Z" fill="#fff"></path>
+    </svg>
+  </section>
+
+  <!-- =====JOIN MODAL=====-->
+  <div id="joinModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeJoinModal()">&times;</span>
+
+      <h2>Join Rankers Academy</h2>
+      <p>Fill the details below to join:</p>
+
+      <form id="joinForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <input type="text" id="class" placeholder="Class" required>
+
+        <button type="button" class="submit-btn" onclick="sendToWhatsApp()">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====ABOUT SECTION===== -->
+  <section class="about-section" id="about">
+
+
+    <div class="header">
+      <h2>We are two passionate coaches with years of experience</h2>
+      <h2 class="subheading">Two Mentors, One Mission 🎯📘</h2>
+    </div>
+
+    <div class="team-container">
+
+      <div class="coach-card">
+        <img src="images/shanker.jpeg" alt="Coach Arjun">
+        <h3>Shanker sir</h3>
+        <h4>Founder & Head Instructor</h4>
+        <p>Specialist in English and Social Studies with a passion for helping students excel.</p>
+      </div>
+
+      <div class="coach-card">
+        <img src="images/ravi.jpeg" alt="Coach Ravi">
+        <h3>Arjun sir</h3>
+        <h4>Co-Founder & Academic Mentor</h4>
+        <p>B.Tech (Engineer), DTU</p>
+        <p>Expert in Mathematics and Science with over 4 years of teaching experience.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!--===== COURSE SECTION ===== -->
+  <section class="courses-scroll" id="courses">
+    <h2>Our Courses</h2>
+
+    <div class="scroll-container">
+
+      <div class="course-card">
+        <img src="images/1.2class.jpg" alt="">
+        <h3>Class 1</h3>
+        <p>Basic Maths + Reading Skills</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/2.1class.jpg" alt="">
+        <h3>Class 2</h3>
+        <p>Maths + English Foundation</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/3.1class.jpg" alt="">
+        <h3>Class 3</h3>
+        <p>Maths + EVS + English Basics</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/4.1class.jpg" alt="">
+        <h3>Class 4</h3>
+        <p>Maths + Science + Grammar Skills</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/5.1class.jpg" alt="">
+        <h3>Class 5</h3>
+        <p>Maths + Science + Olympiad Basics</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/6.1class.jpg" alt="">
+        <h3>Class 6</h3>
+        <p>Maths + Science Full Syllabus</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/7.1class.jpg" alt="">
+        <h3>Class 7</h3>
+        <p>Maths + Science + Weekly Tests</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/8.1class.jpg" alt="">
+        <h3>Class 8</h3>
+        <p>Maths + Science Complete Course</p>
+      </div>
+
+
+      <div class="course-card">
+        <img src="images/9.1class.jpg" alt="">
+        <h3>Class 9 Maths</h3>
+        <p>Full syllabus + weekly tests</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/10.2class.jpg" alt="">
+        <h3>Class 10 Maths</h3>
+        <p>Boards-oriented live classes</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/11.2class.jpg" alt="">
+        <h3>Class 11 Maths</h3>
+        <p>NCERT + PYQs + Doubts</p>
+      </div>
+
+      <div class="course-card">
+        <img src="images/12.1class.jpg" alt="">
+        <h3>Class 12 Maths</h3>
+        <p>Complete syllabus + sample papers</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!--=====OUR SERVICE SECTION====== -->
+  <section class="services-scroll" id="services">
+    <h2>Our Services</h2>
+
+    <div class="services-container">
+
+      <div class="service-card">
+        <img src="images/Hometuion.jpg" alt="">
+        <h3>Home tuition</h3>
+        <p>Focused learning with personal guidance.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/dounbt.jpg" alt="">
+        <h3>Doubt Support</h3>
+        <p>Ask doubts anytime and get instant solutions.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/test.jpg" alt="">
+        <h3>Weekly Tests</h3>
+        <p>Test your preparation with structured mock tests.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/crashcourse.jpg" alt="">
+        <h3>Crash Courses for Boards</h3>
+        <p>High-quality notes & chapter-wise PDFs.</p>
+      </div>
+
+      <div class="service-card">
+        <img src="images/dounbt.jpg" alt="Compartment Classes">
+        <h3>Compartment Classes</h3>
+        <p>Focused revision & doubt clearing to help you pass compartment exams.</p>
+        <span class="badge">Limited Seats</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!--========= Notes class 9th and 10th ========== -->
+   <div id="ra-ncert-root">
+
+  <!-- HEADER -->
+  <div class="ra-ncert-header">
+    <h1>📘 NCERT Notes – Class 9th & 10th</h1>
+    <p>Chapter-wise Notes</p>
+  </div>
+
+  <!-- CLASS -->
+  <div id="ra-ncert-class" class="ra-ncert-section">
+    <h2>Select Your Class</h2>
+    <div class="ra-ncert-grid">
+      <div class="ra-ncert-card" data-class="9">Class 9th Notes</div>
+      <div class="ra-ncert-card" data-class="10">Class 10th Notes</div>
+    </div>
+  </div>
+
+  <!-- SUBJECT -->
+  <div id="ra-ncert-subject" class="ra-ncert-section ra-ncert-hidden">
+    <button class="ra-ncert-back" data-back="class">← Back</button>
+    <div class="ra-ncert-breadcrumb">
+      Class <span id="ra-ncert-bc-class"></span>
+    </div>
+    <h2>Select Subject</h2>
+    <div class="ra-ncert-grid">
+      <div class="ra-ncert-card" data-subject="Maths">📐 Mathematics</div>
+      <div class="ra-ncert-card" data-subject="Science">🔬 Science</div>
+      <div class="ra-ncert-card" data-subject="SST">🌍 Social Science</div>
+    </div>
+  </div>
+
+  <!-- MEDIUM -->
+  <div id="ra-ncert-medium" class="ra-ncert-section ra-ncert-hidden">
+    <button class="ra-ncert-back" data-back="subject">← Back</button>
+    <div class="ra-ncert-breadcrumb">
+      Class <span id="ra-ncert-bc-class2"></span> ›
+      <span id="ra-ncert-bc-subject"></span>
+    </div>
+    <h2>Select Medium</h2>
+    <div class="ra-ncert-grid">
+      <div class="ra-ncert-card" data-medium="English">📘 English</div>
+      <div class="ra-ncert-card" data-medium="Hindi">📕 हिंदी</div>
+    </div>
+  </div>
+
+  <!-- CHAPTER -->
+  <div id="ra-ncert-chapter" class="ra-ncert-section ra-ncert-hidden">
+    <button class="ra-ncert-back" data-back="medium">← Back</button>
+    <div class="ra-ncert-breadcrumb">
+      Class <span id="ra-ncert-bc-class3"></span> ›
+      <span id="ra-ncert-bc-subject2"></span> ›
+      <span id="ra-ncert-bc-medium"></span>
+    </div>
+    <h2>Chapter-wise Notes</h2>
+    <ul id="ra-ncert-chapter-list"></ul>
+  </div>
+
+  <!-- PDF -->
+  <div id="ra-ncert-pdf" class="ra-ncert-section ra-ncert-hidden">
+    <button class="ra-ncert-back" data-back="chapter">← Back</button>
+    <div id="ra-ncert-pdf-breadcrumb" class="ra-ncert-breadcrumb"></div>
+    <h2 id="ra-ncert-pdf-title"></h2>
+    <iframe id="ra-ncert-pdf-viewer"></iframe>
+      <ul id="ra-ncert-chapter-list"></ul>
+
+  </div>
+  
+
+</div>
+
+  <!-- ================= NCERT NOTES (11th & 12th) ================= -->
+  <div class="ncert-notes">
+
+    <div class="container">
+
+      <!-- HEADER -->
+      <div class="header">
+        <h1>📘 NCERT Notes – Class 11th & 12th</h1>
+        <p>Chapter-wise Notes | PDF View & Download</p>
+      </div>
+
+      <!-- CLASS SELECTION -->
+      <div id="notesClassSection" class="section">
+        <h2>Select Your Class</h2>
+
+        <div class="grid">
+          <div class="card" onclick="notesSelectClass('11')">
+            Class 11th Notes
+          </div>
+          <div class="card" onclick="notesSelectClass('12')">
+            Class 12th Notes
+          </div>
+        </div>
+      </div>
+
+      <!-- STREAM SELECTION -->
+      <div id="notesStreamSection" class="section hidden">
+        <button class="back-btn" onclick="notesGoBack('class')">← Back</button>
+        <div class="breadcrumb">
+          Class <span id="notesSelectedClass"></span>
+        </div>
+
+        <h2>Select Stream</h2>
+
+        <div class="grid">
+          <div class="card" onclick="notesSelectStream('Science')">🔬 Science</div>
+          <div class="card" onclick="notesSelectStream('Commerce')">💼 Commerce</div>
+          <div class="card" onclick="notesSelectStream('Arts')">🎨 Arts</div>
+        </div>
+      </div>
+
+      <!-- SUBJECT SELECTION -->
+      <div id="notesSubjectSection" class="section hidden">
+        <button class="back-btn" onclick="notesGoBack('stream')">← Back</button>
+
+        <div class="breadcrumb">
+          Class <span id="notesBcClass"></span> ›
+          <span id="notesBcStream"></span>
+        </div>
+
+        <h2>Select Subject</h2>
+        <div id="notesSubjectGrid" class="grid"></div>
+      </div>
+
+      <!-- MEDIUM SELECTION -->
+      <div id="notesMediumSection" class="section hidden">
+        <button class="back-btn" onclick="notesGoBack('subject')">← Back</button>
+
+        <div class="breadcrumb">
+          Class <span id="notesBcClass2"></span> ›
+          <span id="notesBcStream2"></span> ›
+          <span id="notesBcSubject"></span>
+        </div>
+
+        <h2>Select Medium</h2>
+
+        <div class="grid">
+          <div class="card" onclick="notesSelectMedium('English')">📘 English</div>
+          <div class="card" onclick="notesSelectMedium('Hindi')">📕 हिंदी</div>
+        </div>
+      </div>
+
+      <!-- CHAPTER LIST -->
+      <div id="notesChapterSection" class="section hidden">
+        <button class="back-btn" onclick="notesGoBack('medium')">← Back</button>
+
+        <div class="breadcrumb">
+          Class <span id="notesBcClass3"></span> ›
+          <span id="notesBcStream3"></span> ›
+          <span id="notesBcSubject2"></span> ›
+          <span id="notesBcMedium"></span>
+        </div>
+
+        <h2>Chapter-wise Notes</h2>
+        <ul id="notesChapterList" class="chapter-list"></ul>
+      </div>
+
+      <!-- PDF VIEWER -->
+      <div id="notesPdfSection" class="section hidden">
+        <button class="back-btn" onclick="notesGoBack('chapter')">
+          ← Back to Chapters
+        </button>
+
+        <div class="breadcrumb" id="notesPdfBreadcrumb"></div>
+        <h2 id="notesPdfTitle"></h2>
+
+        <iframe id="notesPdfViewer" class="pdf-viewer" src="" loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===== NCERT SOLUTION 11TH & 12TH ====== -->
+  <div class="container">
+    <div class="header">
+      <h1>📚 NCERT Solutions Class 11th & 12th</h1>
+      <p>Complete Solutions for Class 11th & 12th</p>
+    </div>
+
+    <!-- Class Selection -->
+    <div id="classSection" class="section">
+      <h2>Select Your Class</h2>
+      <div class="grid">
+        <div class="card" onclick="selectClass('11')">
+          <h3>Class 11th</h3>
+        </div>
+        <div class="card" onclick="selectClass('12')">
+          <h3>Class 12th</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stream Selection -->
+    <div id="streamSection" class="section hidden">
+      <button class="back-btn" onclick="goBack('class')">← Back</button>
+      <div class="breadcrumb">Class <span id="selectedClass"></span></div>
+      <h2>Select Your Stream</h2>
+      <div class="grid">
+        <div class="card" onclick="selectStream('Arts')">
+          <h3>🎨 Arts</h3>
+        </div>
+        <div class="card" onclick="selectStream('Commerce')">
+          <h3>💼 Commerce</h3>
+        </div>
+        <div class="card" onclick="selectStream('Science')">
+          <h3>🔬 Science</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Subject Selection -->
+    <div id="subjectSection" class="section hidden">
+      <button class="back-btn" onclick="goBack('stream')">← Back</button>
+      <div class="breadcrumb">Class <span id="bcClass"></span> > <span id="bcStream"></span></div>
+      <h2>Select Your Subject</h2>
+      <div id="subjectGrid" class="grid"></div>
+    </div>
+
+    <!-- Medium Selection -->
+    <div id="mediumSection" class="section hidden">
+      <button class="back-btn" onclick="goBack('subject')">← Back</button>
+      <div class="breadcrumb">Class <span id="bcClass2"></span> > <span id="bcStream2"></span> > <span
+          id="bcSubject"></span></div>
+      <h2>Select Medium</h2>
+      <div class="grid">
+        <div class="card" onclick="selectMedium('English')">
+          <h3>📖 English</h3>
+        </div>
+        <div class="card" onclick="selectMedium('Hindi')">
+          <h3>📖 हिंदी</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- Chapter List -->
+    <div id="chapterSection" class="section hidden">
+      <button class="back-btn" onclick="goBack('medium')">← Back</button>
+      <div class="breadcrumb">Class <span id="bcClass3"></span> > <span id="bcStream3"></span> > <span
+          id="bcSubject2"></span> > <span id="bcMedium"></span></div>
+      <h2>Chapters</h2>
+      <ul id="chapterList" class="chapter-list"></ul>
+    </div>
+
+    <!-- PDF Viewer -->
+    <div id="pdfSection" class="section hidden">
+      <button class="back-btn" onclick="goBack('chapter')">← Back to Chapters</button>
+      <div class="breadcrumb">
+        <span id="pdfBreadcrumb"></span>
+      </div>
+      <h2 id="pdfTitle"></h2>
+      <iframe id="pdfViewer" class="pdf-viewer"></iframe>
+    </div>
+  </div>
+
+  <!-- =====NCERT SOLUTION 1st to 10th===== -->
+  <section class="ncert-section" id="ncert">
+    <h2>NCERT Solutions – Class 1st to 10th</h2>
+
+    <!-- CLASS BUTTONS -->
+    <div class="class-list">
+      <button onclick="openClass('class1')">Class 1</button>
+      <button onclick="openClass('class2')">Class 2</button>
+      <button onclick="openClass('class3')">Class 3</button>
+      <button onclick="openClass('class4')">Class 4</button>
+      <button onclick="openClass('class5')">Class 5</button>
+      <button onclick="openClass('class6')">Class 6</button>
+      <button onclick="openClass('class7')">Class 7</button>
+      <button onclick="openClass('class8')">Class 8</button>
+      <button onclick="openClass('class9')">Class 9</button>
+      <button onclick="openClass('class10')">Class 10</button>
+    </div>
+
+    <!-- ========== CLASS 1 ========== -->
+
+    <div id="class1" class="class-box">
+      <h2>Class 1 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c1eng')">English</button>
+        <button onclick="openSubject('c1hin')">Hindi</button>
+        <button onclick="openSubject('c1math')">Maths</button>
+        <button onclick="openSubject('c1sci')">Science</button>
+        <button onclick="openSubject('c1sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c1eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c1engEng')">English Medium</button>
+          <button onclick="openMedium('c1engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c1engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c1engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c1hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c1hinEng')">English Medium</button>
+          <button onclick="openMedium('c1hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c1hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c1hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c1math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c1mathEng')">English Medium</button>
+          <button onclick="openMedium('c1mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c1mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c1mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c1sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c1sciEng')">English Medium</button>
+          <button onclick="openMedium('c1sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c1sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c1sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – पौधे
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जानवर
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c1sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c1sstEng')">English Medium</button>
+          <button onclick="openMedium('c1sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c1sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c1sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – मेरा विद्यालय
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – हमारे सहायक
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ========== CLASS 2 ========== -->
+    <div id="class2" class="class-box">
+      <h2>Class 2 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c2eng')">English</button>
+        <button onclick="openSubject('c2hin')">Hindi</button>
+        <button onclick="openSubject('c2math')">Maths</button>
+        <button onclick="openSubject('c2sci')">Science</button>
+        <button onclick="openSubject('c2sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c2eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2engEng')">English Medium</button>
+          <button onclick="openMedium('c2engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c2hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2hinEng')">English Medium</button>
+          <button onclick="openMedium('c2hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c2math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2mathEng')">English Medium</button>
+          <button onclick="openMedium('c2mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c2sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sciEng')">English Medium</button>
+          <button onclick="openMedium('c2sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c2sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें</li>
+            <li>अध्याय 2 – पौधे</li>
+            <li>अध्याय 3 – जानवर</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c2sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sstEng')">English Medium</button>
+          <button onclick="openMedium('c2sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c2sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – मेरा विद्यालय
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – हमारे सहायक
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ========== CLASS 3 ========== -->
+    <div id="class3" class="class-box">
+      <h2>Class 3 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c3eng')">English</button>
+        <button onclick="openSubject('c3hin')">Hindi</button>
+        <button onclick="openSubject('c3math')">Maths</button>
+        <button onclick="openSubject('c3sci')">Science</button>
+        <button onclick="openSubject('c3sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c3eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c3engEng')">English Medium</button>
+          <button onclick="openMedium('c3engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c3engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c3hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c3hinEng')">English Medium</button>
+          <button onclick="openMedium('c3hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c3hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c3hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c3math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c3mathEng')">English Medium</button>
+          <button onclick="openMedium('c3mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c3mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c3mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c3sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c3sciEng')">English Medium</button>
+          <button onclick="openMedium('c3sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c3sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c3sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – पौधे
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जानवर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c3sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c3sstEng')">English Medium</button>
+          <button onclick="openMedium('c3sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c3sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c3sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>
+        </div>
+      </div>
+
+    </div>
+
+    <!--===== CLASS 4 =====-->
+    <div id="class4" class="class-box">
+      <h2>Class 4 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c4eng')">English</button>
+        <button onclick="openSubject('c4hin')">Hindi</button>
+        <button onclick="openSubject('c4math')">Maths</button>
+        <button onclick="openSubject('c4sci')">Science</button>
+        <button onclick="openSubject('c4sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c4eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c4engEng')">English Medium</button>
+          <button onclick="openMedium('c4engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c4engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c4engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c4hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c4hinEng')">English Medium</button>
+          <button onclick="openMedium('c4hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c4hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c4hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c4math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c4mathEng')">English Medium</button>
+          <button onclick="openMedium('c4mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c4mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c4mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c4sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c4sciEng')">English Medium</button>
+          <button onclick="openMedium('c4sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c4sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c4sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – पौधे
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जानवर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c4sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c4sstEng')">English Medium</button>
+          <button onclick="openMedium('c4sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c4sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c4sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – मेरा विद्यालय
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – हमारे सहायक
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+
+    <!-- CLASS 5 -->
+    <div id="class5" class="class-box">
+      <h2>Class 5 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c5eng')">English</button>
+        <button onclick="openSubject('c5hin')">Hindi</button>
+        <button onclick="openSubject('c5math')">Maths</button>
+        <button onclick="openSubject('c5sci')">Science</button>
+        <button onclick="openSubject('c5sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c5eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c5engEng')">English Medium</button>
+          <button onclick="openMedium('c5engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c5engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c5engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c5hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c5hinEng')">English Medium</button>
+          <button onclick="openMedium('c5hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c5hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c5hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c5math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c5mathEng')">English Medium</button>
+          <button onclick="openMedium('c5mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c5mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes</li>
+            <li>Chapter 2 – Numbers 1–10</li>
+            <li>Chapter 3 – Addition</li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c5mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ</li>
+            <li>अध्याय 2 – संख्या 1–10</li>
+            <li>अध्याय 3 – जोड़</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c5sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c5sciEng')">English Medium</button>
+          <button onclick="openMedium('c5sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c5sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things</li>
+            <li>Chapter 2 – Plants</li>
+            <li>Chapter 3 – Animals</li>
+          </ul>
+        </div>
+
+        <div id="c5sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें</li>
+            <li>अध्याय 2 – पौधे</li>
+            <li>अध्याय 3 – जानवर</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c5sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c5sstEng')">English Medium</button>
+          <button onclick="openMedium('c5sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c5sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family</li>
+            <li>Chapter 2 – My School</li>
+            <li>Chapter 3 – Our Helpers</li>
+          </ul>
+        </div>
+
+        <div id="c5sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार</li>
+            <li>अध्याय 2 – मेरा विद्यालय</li>
+            <li>अध्याय 3 – हमारे सहायक</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLASS 6 -->
+    <div id="class6" class="class-box">
+      <h2>Class 6 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c2eng')">English</button>
+        <button onclick="openSubject('c2hin')">Hindi</button>
+        <button onclick="openSubject('c2math')">Maths</button>
+        <button onclick="openSubject('c2sci')">Science</button>
+        <button onclick="openSubject('c2sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c2eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2engEng')">English Medium</button>
+          <button onclick="openMedium('c2engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c2hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2hinEng')">English Medium</button>
+          <button onclick="openMedium('c2hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c2math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2mathEng')">English Medium</button>
+          <button onclick="openMedium('c2mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes</li>
+            <li>Chapter 2 – Numbers 1–10</li>
+            <li>Chapter 3 – Addition</li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ</li>
+            <li>अध्याय 2 – संख्या 1–10</li>
+            <li>अध्याय 3 – जोड़</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c2sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sciEng')">English Medium</button>
+          <button onclick="openMedium('c2sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things</li>
+            <li>Chapter 2 – Plants</li>
+            <li>Chapter 3 – Animals</li>
+          </ul>
+        </div>
+
+        <div id="c2sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें</li>
+            <li>अध्याय 2 – पौधे</li>
+            <li>अध्याय 3 – जानवर</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c2sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sstEng')">English Medium</button>
+          <button onclick="openMedium('c2sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family</li>
+            <li>Chapter 2 – My School</li>
+            <li>Chapter 3 – Our Helpers</li>
+          </ul>
+        </div>
+
+        <div id="c2sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार</li>
+            <li>अध्याय 2 – मेरा विद्यालय</li>
+            <li>अध्याय 3 – हमारे सहायक</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLASS 7 -->
+    <div id="class7" class="class-box">
+      <h2>Class 7 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c2eng')">English</button>
+        <button onclick="openSubject('c2hin')">Hindi</button>
+        <button onclick="openSubject('c2math')">Maths</button>
+        <button onclick="openSubject('c2sci')">Science</button>
+        <button onclick="openSubject('c2sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c2eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2engEng')">English Medium</button>
+          <button onclick="openMedium('c2engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c2hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2hinEng')">English Medium</button>
+          <button onclick="openMedium('c2hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c2math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2mathEng')">English Medium</button>
+          <button onclick="openMedium('c2mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes</li>
+            <li>Chapter 2 – Numbers 1–10</li>
+            <li>Chapter 3 – Addition</li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ</li>
+            <li>अध्याय 2 – संख्या 1–10</li>
+            <li>अध्याय 3 – जोड़</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c2sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sciEng')">English Medium</button>
+          <button onclick="openMedium('c2sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things</li>
+            <li>Chapter 2 – Plants</li>
+            <li>Chapter 3 – Animals</li>
+          </ul>
+        </div>
+
+        <div id="c2sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें</li>
+            <li>अध्याय 2 – पौधे</li>
+            <li>अध्याय 3 – जानवर</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c2sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sstEng')">English Medium</button>
+          <button onclick="openMedium('c2sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family</li>
+            <li>Chapter 2 – My School</li>
+            <li>Chapter 3 – Our Helpers</li>
+          </ul>
+        </div>
+
+        <div id="c2sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार</li>
+            <li>अध्याय 2 – मेरा विद्यालय</li>
+            <li>अध्याय 3 – हमारे सहायक</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLASS 8 -->
+    <div id="class8" class="class-box">
+      <h2>Class 8 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c8eng')">English</button>
+        <button onclick="openSubject('c8hin')">Hindi</button>
+        <button onclick="openSubject('c8math')">Maths</button>
+        <button onclick="openSubject('c8sci')">Science</button>
+        <button onclick="openSubject('c8sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c8eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2engEng')">English Medium</button>
+          <button onclick="openMedium('c2engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c2hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2hinEng')">English Medium</button>
+          <button onclick="openMedium('c2hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c2math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2mathEng')">English Medium</button>
+          <button onclick="openMedium('c2mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes</li>
+            <li>Chapter 2 – Numbers 1–10</li>
+            <li>Chapter 3 – Addition</li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c2mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ</li>
+            <li>अध्याय 2 – संख्या 1–10</li>
+            <li>अध्याय 3 – जोड़</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c2sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sciEng')">English Medium</button>
+          <button onclick="openMedium('c2sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things</li>
+            <li>Chapter 2 – Plants</li>
+            <li>Chapter 3 – Animals</li>
+          </ul>
+        </div>
+
+        <div id="c2sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें</li>
+            <li>अध्याय 2 – पौधे</li>
+            <li>अध्याय 3 – जानवर</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c2sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c2sstEng')">English Medium</button>
+          <button onclick="openMedium('c2sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c2sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family</li>
+            <li>Chapter 2 – My School</li>
+            <li>Chapter 3 – Our Helpers</li>
+          </ul>
+        </div>
+
+        <div id="c2sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार</li>
+            <li>अध्याय 2 – मेरा विद्यालय</li>
+            <li>अध्याय 3 – हमारे सहायक</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLASS 9 -->
+    <div id="class9" class="class-box">
+      <h2>Class 9 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c9eng')">English</button>
+        <button onclick="openSubject('c9hin')">Hindi</button>
+        <button onclick="openSubject('c9math')">Maths</button>
+        <button onclick="openSubject('c9sci')">Science</button>
+        <button onclick="openSubject('c9sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c9eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+        <div class="medium-list">
+          <button onclick="openMedium('c9engEng')">English Medium</button>
+          <button onclick="openMedium('c9engHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c9engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="pdfs/class9/english/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class9/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c9engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class9/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class9/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class9/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c9hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+        <div class="medium-list">
+          <button onclick="openMedium('c9hinEng')">English Medium</button>
+          <button onclick="openMedium('c9hinHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c9hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class9/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class9/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class9/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c9hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class9/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class9/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class9/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c9math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+        <div class="medium-list">
+          <button onclick="openMedium('c9mathEng')">English Medium</button>
+          <button onclick="openMedium('c9mathHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c9mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c9mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c9sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+        <div class="medium-list">
+          <button onclick="openMedium('c9sciEng')">English Medium</button>
+          <button onclick="openMedium('c9sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c9sciEng" class="medium-box">
+          <h4>Science – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c9sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – पौधे
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जानवर
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c9sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+        <div class="medium-list">
+          <button onclick="openMedium('c9sstEng')">English Medium</button>
+          <button onclick="openMedium('c9sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c9sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c9sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – मेरा विद्यालय
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – हमारे सहायक
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CLASS 10 -->
+    <div id="class10" class="class-box">
+      <h2>Class 10 – All Subjects</h2>
+
+      <!-- SUBJECT BUTTONS -->
+      <div class="subject-list">
+        <button onclick="openSubject('c10eng')">English</button>
+        <button onclick="openSubject('c10hin')">Hindi</button>
+        <button onclick="openSubject('c10math')">Maths</button>
+        <button onclick="openSubject('c10sci')">Science</button>
+        <button onclick="openSubject('c10sst')">SST</button>
+      </div>
+
+      <!-- ================= ENGLISH ================= -->
+      <div id="c10eng" class="subject-box">
+        <h3>English (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c10engEng')">English Medium</button>
+          <button onclick="openMedium('c10engHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c2engEng" class="medium-box">
+          <h4>English – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – A Happy Child
+              <a href="chapter1.pdf" target="_blank">Open</a>
+              <a download href="chapter1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Three Little Pigs
+              <a href="pdfs/class1/english/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – The Bubble
+              <a href="pdfs/class1/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c10engHin" class="medium-box">
+          <h4>English – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – खुश बच्चा
+              <a href="pdfs/class1/english/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch1.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – तीन छोटे सूअर
+              <a href="pdfs/class1/english/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch2.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – बुलबुला
+              <a href="pdfs/class1/english/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/english/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= HINDI ================= -->
+      <div id="c10hin" class="subject-box">
+        <h3>Hindi (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c10hinEng')">English Medium</button>
+          <button onclick="openMedium('c10hinHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c10hinEng" class="medium-box">
+          <h4>Hindi – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Jhoola
+              <a href="pdfs/class1/hindi/em/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch1.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Aam ki Kahani
+              <a href="pdfs/class1/hindi/em/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch2.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Dosti
+              <a href="pdfs/class1/hindi/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c10hinHin" class="medium-box">
+          <h4>Hindi – Hindi Medium</h4>
+          <ul>
+            <li>पाठ 1 – झूला
+              <a href="pdfs/class1/hindi/hm/ch1.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch1.pdf">Download</a>
+            </li>
+            <li>पाठ 2 – आम की कहानी
+              <a href="pdfs/class1/hindi/hm/ch2.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch2.pdf">Download</a>
+            </li>
+            <li>पाठ 3 – दोस्ती
+              <a href="pdfs/class1/hindi/hm/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class1/hindi/hm/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= MATHS ================= -->
+      <div id="c10math" class="subject-box">
+        <h3>Maths (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c10mathEng')">English Medium</button>
+          <button onclick="openMedium('c10mathHin')">Hindi Medium</button>
+        </div>
+
+        <!-- English Medium -->
+        <div id="c10mathEng" class="medium-box">
+          <h4>Maths – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Shapes
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Numbers 1–10
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Addition
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Hindi Medium -->
+        <div id="c10mathHin" class="medium-box">
+          <h4>Maths – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – आकृतियाँ
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – संख्या 1–10
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जोड़
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SCIENCE ================= -->
+      <div id="c10sci" class="subject-box">
+        <h3>Science (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c10sciEng')">English Medium</button>
+          <button onclick="openMedium('c10sciHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c10sciEng" class="medium-box">
+          <h4>Scie0nce – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – Living Things
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – Plants
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Animals
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c10sciHin" class="medium-box">
+          <h4>Science – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – जीवित चीजें
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – पौधे
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – जानवर
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ================= SST ================= -->
+      <div id="c10sst" class="subject-box">
+        <h3>SST (Choose Medium)</h3>
+
+        <div class="medium-list">
+          <button onclick="openMedium('c10sstEng')">English Medium</button>
+          <button onclick="openMedium('c10sstHin')">Hindi Medium</button>
+        </div>
+
+        <div id="c10sstEng" class="medium-box">
+          <h4>SST – English Medium</h4>
+          <ul>
+            <li>Chapter 1 – My Family
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 2 – My School
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>Chapter 3 – Our Helpers
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+
+        <div id="c10sstHin" class="medium-box">
+          <h4>SST – Hindi Medium</h4>
+          <ul>
+            <li>अध्याय 1 – मेरा परिवार
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 2 – मेरा विद्यालय
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+            <li>अध्याय 3 – हमारे सहायक
+              <a href="pdfs/class9/english/em/ch3.pdf" target="_blank">Open</a>
+              <a download href="pdfs/class9/english/em/ch3.pdf">Download</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+
+  </section>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  
+<!-- =====GALLERY SECTION=====-->
+<section class="gallery" id="gallery">
+  <h2>Our Gallery</h2>
+
+  <div class="gallery-wrapper">
+    <button class="scroll-btn scroll-left" id="scrollLeft">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+    
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="images/student.4.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/student.2.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+      
+      <div class="gallery-item">
+        <img src="images/student.3.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+      
+      <div class="gallery-item">
+        <img src="images/students.4.jpeg" alt="Students" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+      
+      <div class="gallery-item">
+        <img src="images/student.1.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/student.9.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/student.10.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+      
+      <div class="gallery-item">
+        <img src="images/student.8.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+     
+      <div class="gallery-item">
+        <img src="images/student.5.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/student.6.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/student.7.jpeg" alt="Student" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/coaching.1.jpeg" alt="Coaching" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/choaching.2.jpeg" alt="Coaching" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+      
+      <div class="gallery-item">
+        <img src="images/rankers.jpeg" alt="Rankers" loading="lazy">
+        <div class="overlay">
+          <i class="fas fa-search-plus"></i>
+        </div>
+      </div>
+    </div>
+
+    <button class="scroll-btn scroll-right" id="scrollRight">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <span class="close-lightbox">&times;</span>
+    <span class="prev-btn">&#10094;</span>
+    <span class="next-btn">&#10095;</span>
+    <img class="lightbox-img" id="lightbox-img" src="" alt="Gallery Image">
+    <div class="image-counter"></div>
+  </div>
+</section>
+
+<!-- =====IMAGE POPUP===== -->
+<div id="imgBox">
+  <span onclick="closeImg()">×</span>
+  <img id="fullImg">
+</div>
+
+
+  <!--=== CONTACT SECTION ====== -->
+<section id="contact" class="contact-section">
+  <div class="contact-container">
+
+    <div class="contact-left">
+      <div class="academy-badge">📚 Ranker Academy</div>
+      <h2 class="contact-title">Let's Connect!</h2>
+      <p class="contact-subtitle">Join Our Learning Community</p>
+      <p class="contact-desc">Ready to start your journey to academic excellence? Fill out the form and our team will reach out to you shortly. We're here to help you achieve your goals!</p>
+
+      <div class="social-section">
+        <p class="social-title">Follow Us On Social Media</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/invites/contact/?igsh=astfcspoivxz&utm_content=5geu511" target="_blank" class="social-btn instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://www.facebook.com/arjun.arjun.659354" target="_blank" class="social-btn facebook">
+            <i class="fab fa-facebook"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/arjun-arjun-b6551128a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" class="social-btn linkedin">
+            <i class="fab fa-linkedin"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-right">
+      <h3 class="form-title">Send Us A Message</h3>
+      <p class="form-subtitle">We'll get back to you within 24 hours</p>
+      
+      <form id="whatsappForm">
+        <input type="text" id="studentName" placeholder="Your Name *" required>
+        <input type="tel" id="studentPhone" placeholder="Phone Number *" required>
+        <input type="text" id="studentClass" placeholder="Class / Course *" required>
+        <textarea id="studentMessage" placeholder="Your Message (Optional)"></textarea>
+
+        <button type="submit" class="contact-btn">
+          <i class="fab fa-whatsapp"></i> Send Message
+        </button>
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!--===== FOOTER SECTION ===== -->
+  <footer>
+    <div class="footer-container">
+      <!-- About / Branding -->
+      <div class="footer-section about">
+        <h2 class="glow">Rankers Academy</h2>
+        <p>Making learning maths fun and easy for every student. Explore our notes, tests, and classes from Class 1 to
+          12.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-section links">
+        <h3 class="glow">Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="notes.html">Notes</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2023 Rankers Academy. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- ====== JS FOR NAVBAR TOGGLE ====== -->
+  <script>
+    // Toggle mobile menu
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+  <!-- connect js  -->
+  <script src="script.js"></script>
+
+  <script>
+  const imgBox = document.getElementById("imgBox");
+  const fullImg = document.getElementById("fullImg");
+
+  function openImg(pic){
+    imgBox.style.display = "flex";
+    fullImg.src = pic;
+  }
+
+  function closeImg(){
+    imgBox.style.display = "none";
+  }
+</script>
+
+
+</body>
+
+</html>
